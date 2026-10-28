@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "42b28f5941f8e303",
+            "id": "a7f492e6ae4dc152",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -179,7 +179,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "42b28f5941f8e303",
+  "active": "a7f492e6ae4dc152",
   "lastOpenFiles": [
     "Разборные материалы 2.md",
     "Тестирование.md",
