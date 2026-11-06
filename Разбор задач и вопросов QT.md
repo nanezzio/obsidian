@@ -1,5 +1,5 @@
 ---
 tags:
   - netology
-  - netology/qt
+  - qt
 ---

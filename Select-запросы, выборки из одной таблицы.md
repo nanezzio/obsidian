@@ -2,7 +2,7 @@
 tags:
   - databases
   - netology
-  - netology/работа_с_базами_данных
+  - работа_с_базами_данных
 ---
 ### INSERT/UPDATE/DELETE запросы
 
