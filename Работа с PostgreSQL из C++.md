@@ -1,6 +1,5 @@
 ---
 tags:
-  - databases
   - netology
   - работа_с_базами_данных
 ---
