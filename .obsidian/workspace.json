@@ -8,16 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "8181c3353573531c",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
-            }
-          },
-          {
             "id": "9f56f21ae8825563",
             "type": "leaf",
             "state": {
@@ -27,8 +17,7 @@
               "title": "Граф"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -62,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#databases",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -192,7 +181,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "fc7f9fcb76d81a67",
+  "active": "9f56f21ae8825563",
   "lastOpenFiles": [
     "Colorama.md",
     "Разбор задач и вопросов QT.md",
