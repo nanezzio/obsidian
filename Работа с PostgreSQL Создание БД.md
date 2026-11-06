@@ -2,6 +2,7 @@
 tags:
   - databases
   - netology
+  - netology/работа_с_базами_данных
 ---
 ### Создание БД. Подключение через psql
 

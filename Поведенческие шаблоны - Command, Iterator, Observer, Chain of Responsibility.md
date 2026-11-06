@@ -1,6 +1,7 @@
 ---
 tags:
   - netology
+  - netology/шаблоны_проектирования
 ---
 ### Список поведенческих шаблонов
 1. Chain of Responsibility

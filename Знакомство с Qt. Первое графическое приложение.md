@@ -1,6 +1,7 @@
 ---
 tags:
   - netology
+  - netology/qt
 ---
 ### Графическое приложение
 
